@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+/* Main container */
+.main{
+    width: 520px;
+    background: #f8fafc;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0px 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Search section */
+.firstDiv div{
+    display: flex;
+    gap: 15px;
+}
+
+#cityName{
+    flex: 1;
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #d1d5db;
+    border-radius: 15px;
+    outline: none;
+}
+
+#cityName:focus{
+    border-color: #38bdf8;
+}
+
+#searchBtn{
+    padding: 14px 25px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#searchBtn:hover{
+    background: #0284c7;
+    transform: scale(1.05);
+}
+
+.firstDiv p{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #475569;
+}
+
+/* Current location button */
+.firstDiv button:last-child{
+    width: 100%;
+    padding: 14px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.firstDiv button:last-child:hover{
+    background: #0f172a;
+}
+
+/* Weather card */
+.secondDiv{
+    margin-top: 30px;
+}
+
+#weatherInfo{
+    background: linear-gradient(135deg, #38bdf8, #06b6d4);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+#temp{
+    font-size: 70px;
+    font-weight: bold;
+}
+
+#city{
+    font-size: 30px;
+    margin: 15px 0 25px;
+}
+
+/* Weather details */
+.otherInfo{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.otherInfo div{
+    flex: 1;
+    background: rgba(255,255,255,0.2);
+    padding: 18px;
+    border-radius: 18px;
+    backdrop-filter: blur(5px);
+}
+
+.otherInfo p:first-child{
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.otherInfo p:last-child{
+    font-size: 22px;
+    font-weight: bold;
+    white-space: nowrap;   /* prevents line break */
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .main{
+        width: 90%;
+        padding: 20px;
+    }
+
+    .firstDiv div{
+        flex-direction: column;
+    }
+
+    .otherInfo{
+        flex-direction: column;
+    }
+}
